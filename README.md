@@ -2,7 +2,7 @@
 
 # Reggae Shark Universe
 
-Prince Upadhyay’s guide to **15 public research repositories**. Start with a question below, open the project’s evidence, or retrieve the exact source revision used by this edition.
+Prince Upadhyay’s guide to **16 public research repositories**. Start with a question below, open the project’s evidence, or retrieve the exact source revision used by this edition.
 
 [Research directory](#the-public-work) · [SharkByte benchmarks](#sharkbyte) · [Claim boundaries](#global-claim-boundary-checklist) · [Reproduce a result](#one-map-independent-source-histories) · [Dossier and archives](#how-to-read-this-archive) · [My researcher profile](https://github.com/reggaesharkk) · [ORCID 0009-0002-1170-4487](https://orcid.org/0009-0002-1170-4487)
 
@@ -52,12 +52,13 @@ See the [Riemann verification repository](https://github.com/reggaesharkk/rieman
 | [STRENGTH-B3 Interceptor Core](https://github.com/reggaesharkk/STRENGTH-B3-Interceptor-Core) | AI systems | Published a correction record withdrawing the earlier H4, hardware and firewall claims. The confirmatory H4 question remains open. |
 | [Strength Intent · Lean](https://github.com/reggaesharkk/strength-intent-ns-lean) | Formal methods | Implemented a toy recurrent forward step in Python and C++ and published two separate Lean inequalities. Training and deployment remain unverified. |
 | [Theory of Bounded Existence](https://github.com/reggaesharkk/theory-of-bounded-existence) | Mathematical modeling | Published 17 Lean boundary theorems and a zero-drive bistability result for the specified four-dimensional ODE. |
+| [The Theory of Me](https://github.com/reggaesharkk/the-theory-of-thinking-me) | Mathematical and computational research | The v0.1 preprint records a model-specific certified fold and an exact finite minimax reconstruction obstruction. The self-model observer is development-only; neither consciousness nor physical universe reconstruction is established. [Registered preprint DOI](https://doi.org/10.5281/zenodo.24688720); All Rights Reserved. |
 | [The Reggae Shark Protocol](https://github.com/reggaesharkk/The-Reggae-Shark-Protocol) | Execution evidence | Released a signed application-level ledger. Version 1.3.2 records 42 Lean theorems across three modules and 42 passing tests. |
 | [SharkLang v2.4.2](https://github.com/reggaesharkk/sharklang-v2.4.2-release) | Governed AI | Released an approval-gated compiler and runtime. Ubuntu passed 70 tests. Windows ARM64 passed 69 with one POSIX-only skip. |
 | [SharkLang Evidence Desk](https://github.com/reggaesharkk/sharklang-evidence-desk) | Release auditing | Released a local ZIP auditor for archive structure, path hazards and SHA-256 manifests. It reads archives without executing their contents. |
 | [SharkByte](https://github.com/reggaesharkk/SharkByte) | Programming languages and simulation | Checked 4,294,967,296 populated GHZ-family entries against a closed-form reference on two platforms. See the [benchmark receipts](#sharkbyte) and bounded H4 replay above. |
 
-The current public source set contains **15 specialist repositories** and the public profile. Private repositories are excluded. Finite certificates remain finite; simulations do not become observations; prototypes do not become production guarantees. Each source repository states its own assumptions and remaining obligations.
+The current public source set contains **16 specialist repositories** and the public profile. Private repositories are excluded. Finite certificates remain finite; simulations do not become observations; prototypes do not become production guarantees. Each source repository states its own assumptions and remaining obligations.
 
 ## One map, independent source histories
 
