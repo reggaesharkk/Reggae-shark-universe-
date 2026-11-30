@@ -2,7 +2,7 @@
 
 # Public repository map
 
-**Updated:** 26 November 2026.
+**Updated:** 1 December 2026.
 
 This is the current index of public source repositories connected to the Reggae Shark Universe. Each specialist repository keeps its own history, issues, license, and project evidence. This umbrella pins the default-branch commit selected for each public source on this date.
 
@@ -14,6 +14,7 @@ I keep scope beside the links: a finite result is not a universal theorem; a dia
 
 | Project | Area | Evidence boundary | Pinned source commit |
 |---|---|---|---|
+| [The Theory of Me](https://github.com/reggaesharkk/the-theory-of-thinking-me) | Mathematical research | v0.1 is an All Rights Reserved preprint with a model-specific fold result and finite minimax obstruction. Its observer remains development-only; no consciousness or physical universe reconstruction claim. [Registered DOI](https://doi.org/10.5281/zenodo.24688720) | `7bedc56a959c616bfd6147b0a1b6a549ed9a1dd3` |
 | [Physics · dynamical sector](https://github.com/reggaesharkk/physics-v1-dynamical-sector) | Mathematical dynamics | Model-specific dynamical-sector and stability work; the observer-to-horizon bridge remains open. | `0527f0c016dfa310ada17573967f16788c6bcb26` |
 | [Ψ Self-Modeling Benchmark](https://github.com/reggaesharkk/psi-self-modeling-benchmark) | AI evaluation | v5.0 VRK-aligned self/peer benchmark with live and replay artifacts. It does not establish consciousness or general self-awareness. | `70abb1ae17dfa55b59ce8d8f99e75c5e485cdc85` |
 | [Navier–Stokes Bridge Audit](https://github.com/reggaesharkk/navier-stokes-bridge-audit) | Validated computation | Finite Fourier–Galerkin results only. M14 scalar recurrence depends on imported bounds. M15 and continuum regularity remain open. | `df401d491cf243d937842eb51be1bd1f5ff8c226` |
