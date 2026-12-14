@@ -35,13 +35,19 @@ Evidence: [integrated Colab summary](https://github.com/reggaesharkk/SharkByte/b
 
 See the [Riemann verification repository](https://github.com/reggaesharkk/riemann-bandwidth1-verification/tree/1c0a8e917fb28bcbc6fedb16866a5a2387112706) and [frontier audit](https://github.com/reggaesharkk/riemann-bandwidth1-frontier-audit/tree/f7af94cd1f2c57186521c662f124f703a1dfcd7d), plus the [Navier–Stokes evidence timeline](https://github.com/reggaesharkk/navier-stokes-bridge-audit/blob/df401d491cf243d937842eb51be1bd1f5ff8c226/notes/NAVIER_STOKES_EVIDENCE_TIMELINE_2026_11_04.md).
 
+### Physics v1.5 · Two outcomes at one gain
+
+At width 0.43 and gain 5.292434, changing the starting state can change the long-term outcome from rest to sustained oscillation. The two cycles have periods near 16.02337 and 16.04685. The shorter one is unstable. The interval proof and the Lean checks cover different parts of the argument.
+
+[Illustrated paper](https://github.com/reggaesharkk/physics-v1-dynamical-sector/blob/75360162dcde231b8086b34971fe273578cc57e2/research/bistability.pdf) · [Proof](https://github.com/reggaesharkk/physics-v1-dynamical-sector/blob/75360162dcde231b8086b34971fe273578cc57e2/research/two-cycle.md) · [Interval bounds](https://github.com/reggaesharkk/physics-v1-dynamical-sector/blob/75360162dcde231b8086b34971fe273578cc57e2/research/validate.log) · [ARM64 replay](https://github.com/reggaesharkk/physics-v1-dynamical-sector/tree/75360162dcde231b8086b34971fe273578cc57e2/research/evidence/20261213-arm64/)
+
 ## The public work
 
 <img src="https://raw.githubusercontent.com/reggaesharkk/reggaesharkk/e42f14d1dc5602775534eec5683b6171c39e641e/assets/orbits.svg" alt="" width="100%">
 
 | Project | Area | Current scope |
 |---|---|---|
-| [Physics · dynamical sector](https://github.com/reggaesharkk/physics-v1-dynamical-sector) | Mathematical dynamics | Lean checks the six boundary faces of the 3D model. The observer-to-horizon bridge remains open. |
+| [Physics · dynamical sector](https://github.com/reggaesharkk/physics-v1-dynamical-sector/blob/75360162dcde231b8086b34971fe273578cc57e2/research/bistability.pdf) | Nonlinear dynamics | A stable equilibrium, a saddle cycle and an attracting cycle coexist at the same gain. [Validated returns](https://github.com/reggaesharkk/physics-v1-dynamical-sector/blob/75360162dcde231b8086b34971fe273578cc57e2/research/two-cycle.md) · 32 selected Lean roots. |
 | [Ψ Self-Modeling Benchmark](https://github.com/reggaesharkk/psi-self-modeling-benchmark) | Diagnostic benchmark | I recorded one live v5.0 Colab run with five model rows; I keep the result diagnostic and make no confirmatory claim. |
 | [Navier–Stokes Bridge Audit](https://github.com/reggaesharkk/navier-stokes-bridge-audit) | Validated computation | Published same-initial-data Fourier–Galerkin records across N = 11–18. M14 depends on imported bounds. M15 and continuum regularity remain open. |
 | [Self-Referential Processing Design Lab](https://github.com/reggaesharkk/self-referential-processing-designlab) | My research and design program | I completed my Phase 7 simulation work and recorded five prospective Pilot B runs (317 calls; USD 0.01926445) and one Pilot A run (540 HTTP 200 calls; USD 0.04127526). I have one partial 260-item prospective confirmatory execution (180 responses: 176 HTTP 200, four HTTP 402; USD 0.01704482); Qwen completed 27 items before the credit boundary. I preserve the receipt mismatch and use first-402 stopping plus hash-verified resume. I have also prepared a separate four-family local-HF v9 runner with a Colab T4 notebook and setup scripts for my existing Debian GCE VM; it keeps per-item checkpoints and uses no inference API spend. I have not run it. The full 260-item run is not complete. | `PREREGISTERED` / `SIMULATED` / `PARTIAL PROSPECTIVE RUN` | [GitHub](https://github.com/reggaesharkk/self-referential-processing-designlab) · [OSF 37H2Y](https://doi.org/10.17605/OSF.IO/37H2Y) · [OSF NV7DZ](https://doi.org/10.17605/OSF.IO/NV7DZ) |
